@@ -4,7 +4,7 @@
     "details": [
       {
         "appID": "GN72R288UH.snowmobile.Snowmobile",
-        "paths": ["/snowmobile-link/challenge/*"]
+        "paths": ["/snowmobile-link/challenge/*", "/challenge/*"]
       }
     ]
   }
